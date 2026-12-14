@@ -2,6 +2,9 @@
 
 > 把这一周跑过的路，变成下一步的方向。
 
+**在线体验：** [runlogai-20-5qw2u5gz4tqb9cmddakznv.streamlit.app](https://runlogai-20-5qw2u5gz4tqb9cmddakznv.streamlit.app)  
+**源码仓库：** [jihang12138/RunLogAI-2.0](https://github.com/jihang12138/RunLogAI-2.0)
+
 RunLog AI 2.0 是一个部署在云端的运动训练日志分析工具。手机浏览器打开网址即可使用，支持 **上传 CSV、手动添加、粘贴文本** 三种输入，本地计算最近 7 天数据，并用 DeepSeek 生成带标签、数据分析、AI 诊断和下周建议的周报。还能生成 **1080×1440 分享卡片**，通过 **周活跃积分** 兑换徽章与权益。
 
 数据和统计在应用进程内处理；只有本地生成的统计摘要会发给 DeepSeek，用户端不需要填写 API Key。
